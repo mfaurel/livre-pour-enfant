@@ -1,0 +1,38 @@
+{
+  "name": "livre-pour-enfant",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "generate": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mfaurel/livre-pour-enfant.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/mfaurel/livre-pour-enfant/issues"
+  },
+  "homepage": "https://github.com/mfaurel/livre-pour-enfant#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.96.0",
+    "dotenv": "^17.4.2",
+    "pdfkit": "^0.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "@types/pdfkit": "^0.17.6",
+    "tsx": "^4.22.1",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.6"
+  }
+}

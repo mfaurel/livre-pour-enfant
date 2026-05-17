@@ -1,0 +1,11 @@
+bin/
+obj/
+*.user
+.vs/
+*.pdf
+node_modules/
+dist/
+build/
+*.log
+
+
